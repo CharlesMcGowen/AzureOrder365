@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.js; style-src 'self' 'unsafe-inline' https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.css; img-src 'self' data: blob: https://tile.openstreetmap.org https://charlesmcgowen.github.io; worker-src 'self' blob:; child-src 'self' blob:; connect-src 'self' https://tile.openstreetmap.org https://threatfox-api.abuse.ch https://api.abuseipdb.com https://www.virustotal.com https://misp.renater.fr; object-src 'none'; base-uri 'self'; form-action 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     
     <!-- SEO Meta Tags -->
     <title>Azure Security Logs Visualization Tool - Interactive Threat Intelligence Map</title>
@@ -15,44 +17,19 @@
     <meta property="og:title" content="Azure Security Logs Visualization Tool">
     <meta property="og:description" content="Interactive threat intelligence mapping for Azure security logs with real-time risk assessment and connection analysis.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://chickenpwny.github.io/AzureOrder365/">
-    <meta property="og:image" content="https://chickenpwny.github.io/AzureOrder365/azure-security-map-preview.png">
+    <meta property="og:url" content="https://charlesmcgowen.github.io/AzureOrder365/">
+    <meta property="og:image" content="https://charlesmcgowen.github.io/AzureOrder365/azure-security-map-preview.png">
     
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Azure Security Logs Visualization Tool">
     <meta name="twitter:description" content="Interactive threat intelligence mapping for Azure security logs with real-time risk assessment.">
-    <meta name="twitter:image" content="https://chickenpwny.github.io/AzureOrder365/azure-security-map-preview.png">
+    <meta name="twitter:image" content="https://charlesmcgowen.github.io/AzureOrder365/azure-security-map-preview.png">
     
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://chickenpwny.github.io/AzureOrder365/">
+    <link rel="canonical" href="https://charlesmcgowen.github.io/AzureOrder365/">
     
-    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.css" crossorigin="anonymous" />
-    
-    <!-- Resume Button Styles -->
-    <style>
-        .resume-trigger-btn {
-            position: fixed;
-            top: 20px;
-            right: 20px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            border: none;
-            padding: 12px 20px;
-            border-radius: 25px;
-            font-size: 14px;
-            font-weight: bold;
-            cursor: pointer;
-            z-index: 1000;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-            transition: all 0.3s ease;
-        }
-        
-        .resume-trigger-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
-        }
-    </style>
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.css" integrity="sha384-p5cy4wHtKSqjnLUNjQ+8ffCwUp0vlLS+6lg1lc3qqXax2E1EmVCMCAimU+R0MOZH" crossorigin="anonymous" />
     
     <style>
         body {
@@ -348,7 +325,7 @@
         "@type": "WebApplication",
         "name": "Azure Security Logs Visualization Tool",
         "description": "Interactive threat intelligence mapping tool for Azure security logs with real-time risk assessment and connection analysis",
-        "url": "https://chickenpwny.github.io/AzureOrder365/",
+        "url": "https://charlesmcgowen.github.io/AzureOrder365/",
         "applicationCategory": "SecurityApplication",
         "operatingSystem": "Web Browser",
         "offers": {
@@ -372,8 +349,6 @@
     </script>
 </head>
 <body>
-    <!-- Resume Trigger Button -->
-    <button class="resume-trigger-btn" onclick="openResume()">📄 View Resume</button>
     
     <main>
         <header>
@@ -589,13 +564,9 @@
     
     <div class="status" id="status">Ready to upload logs</div>
 
-    <script src="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.js" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.js" integrity="sha384-3WUbXI7T+/GIrWP/5MDMjhzLyHQ+0utF3PnJ7ozD7UeN1/bbZ96Hk+Vvd024VYfW" crossorigin="anonymous"></script>
     
     <script>
-        // Resume Button Function
-        function openResume() {
-            window.open('resume.html', '_blank');
-        }
 
         // Embedded Threat Analysis Engine
         class ThreatAnalysisEngine {
@@ -2539,7 +2510,7 @@
 
         // DOM Content Loaded - no auto-open needed
         document.addEventListener('DOMContentLoaded', function() {
-            console.log('DOM Content Loaded - resume button ready');
+            // Application initialized
         });
         
         // Mission Control Variables
